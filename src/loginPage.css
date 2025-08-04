@@ -1,0 +1,71 @@
+.login-container{
+    background-color: rgb(183, 194, 201);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 250px;
+    width: 500px;
+    margin-left: 500px;
+    margin-top: 200px;
+    align-self: center;
+    border-radius: 5px;
+    font-size: 20px;
+    font-family: roboto;
+    box-shadow: black
+}
+.btn{
+    background-color: rgb(167, 138, 127);
+    height: 40px;
+    border-radius: 5px;
+    width: 180px;
+    color: white;
+    font-weight: bold;
+    border-width: 0px;
+    transition: transform 0.2s;
+}
+.btn:hover{
+    background-color: rgb(120, 100, 90);
+    cursor: pointer;
+    transform: scale(1.05);
+    border-color: rgb(158, 154, 160);
+    border-width: 2px;
+}
+.otp-box{
+    width: 200px;
+    height: 30px;
+    border-radius: 5px;
+    border-width: 0px;
+    font-size: 15px;
+    font-family: roboto;
+    padding-left: 10px;
+}
+.logo{
+    background-color: rgb(124, 163, 203);
+    height: 100px;
+    width: auto;
+    border-radius: 5px;
+    padding: 20px;
+}
+.dash-bio{
+    font-size: 20px;
+    font-family: roboto;
+    color: rgb(0, 0, 0);
+    margin-top: 20px;
+    font-size: 20px;
+}   
+.bio{
+    font-size: 20px;
+    font-family: roboto;
+    color: rgb(0, 0, 0);
+    margin-top: 20px;
+    font-weight: bold;
+    
+}
+.photo{
+    height: 100vh;
+    width: auto;
+    border-radius: 5px;
+    padding: 20px;
+    margin-top: 20px;
+}
